@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Трекер привычек",
-  description: "Отмечайте ежедневные привычки — данные хранятся в браузере",
+  title: "Трекер хороших дел",
+  description: "Добавляйте хорошие дела и отслеживайте выполнение по датам",
 };
 
 export default function RootLayout({
