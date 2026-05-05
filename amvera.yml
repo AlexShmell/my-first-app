@@ -1,9 +1,12 @@
-name: my-first-app
-runtime: node
-version: 20
+meta:
+  environment: node
+  toolchain:
+    name: npm
+    version: 20
+
 build:
-  - npm install
-  - npm run build
-start:
-  - npm start
-port: 3000
+  additionalCommands: npm run build
+
+run:
+  command: npm run start
+  containerPort: 3000
