@@ -1,0 +1,9 @@
+name: my-first-app
+runtime: node
+version: 20
+build:
+  - npm install
+  - npm run build
+start:
+  - npm start
+port: 3000
